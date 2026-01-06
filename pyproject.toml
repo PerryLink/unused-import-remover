@@ -1,0 +1,50 @@
+[tool.poetry]
+name = "unused-import-remover"
+version = "0.1.0"
+description = "Safe and predictable Python CLI for removing unused imports"
+authors = ["PerryLink <novelnexusai@outlook.com>"]
+license = "Apache-2.0"
+readme = "README.md"
+homepage = "https://github.com/PerryLink/unused-import-remover"
+repository = "https://github.com/PerryLink/unused-import-remover"
+keywords = ["python", "unused-imports", "static-analysis", "ast", "code-quality"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Environment :: Console",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+packages = [{include = "unused_import_remover", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+pyflakes = "^3.0.0"
+rich = "^13.0.0"
+click = "^8.1.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.0.0"
+pytest-cov = "^4.0.0"
+black = "^23.0.0"
+mypy = "^1.0.0"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.mypy]
+mypy_path = "src"
+
+[tool.poetry.scripts]
+unused-import-remover = "unused_import_remover.cli:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

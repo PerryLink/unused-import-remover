@@ -1,0 +1,103 @@
+# =========================
+# Python cache and artifacts
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*$py.class
+
+# Build / packaging
+build/
+dist/
+site/
+.eggs/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Poetry
+poetry.lock
+
+# Testing / coverage / type checking
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.ruff_cache/
+.tox/
+.nox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================
+# IDE / editor settings
+# =========================
+.vscode/
+.idea/
+.claude/
+*.code-workspace
+
+# =========================
+# Environment files
+# Keep .env.example committed
+# =========================
+.env
+.env.*
+.env.local
+!.env.example
+
+# =========================
+# Logs and runtime files
+# =========================
+*.log
+logs/
+log/
+*.pid
+*.pid.lock
+*.out
+*.err
+*.stackdump
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+*.tmp
+*.temp
+.cache/
+
+# User-uploaded or temporary media/data
+uploads/
+tmp_uploads/
+media/tmp/
+media/uploads/
+*.mp4
+*.mov
+*.avi
+*.webm
+*.wav
+
+# =========================
+# OS-generated files
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Local tool / misc
+# =========================
+.python-version
