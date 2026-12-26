@@ -2,7 +2,7 @@
 
 A safe and predictable Python CLI for removing unused imports without turning your codebase into a formatting gamble.
 
-[![Python](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](./LICENSE)
 [![Build](https://github.com/PerryLink/unused-import-remover/actions/workflows/test.yml/badge.svg)](https://github.com/PerryLink/unused-import-remover/actions/workflows/test.yml)
 [![Star History Chart](https://api.star-history.com/svg?repos=PerryLink/unused-import-remover&type=Date)](https://star-history.com/#PerryLink/unused-import-remover&Date)
@@ -84,7 +84,7 @@ This project is licensed under the Apache License 2.0.
 
 一个安全、可预测的 Python CLI 工具，用于删除未使用的 import，而不是冒险破坏你的代码格式。
 
-[![Python](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](./LICENSE)
 [![Build](https://github.com/PerryLink/unused-import-remover/actions/workflows/test.yml/badge.svg)](https://github.com/PerryLink/unused-import-remover/actions/workflows/test.yml)
 [![Star History Chart](https://api.star-history.com/svg?repos=PerryLink/unused-import-remover&type=Date)](https://star-history.com/#PerryLink/unused-import-remover&Date)

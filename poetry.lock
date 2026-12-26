@@ -522,5 +522,5 @@ markers = {main = "python_version < \"3.11\""}
 
 [metadata]
 lock-version = "2.1"
-python-versions = "^3.8"
-content-hash = "d77b2b74983205083a4a75ae75801bd7f3f6564e255ea5acefded7a6709f8405"
+python-versions = "^3.10"
+content-hash = "5736e8d3bf8c9a664c9e0b0059c3acb320973da1ced7391b657886ff8c2dd4bc"
